@@ -1,0 +1,13 @@
+*
+!/.gitignore
+!/README.md
+!/requirements.txt
+!/spatialnav/
+!/spatialnav/**/
+!/spatialnav/**/*.py
+!/tests/
+!/tests/**/*.py
+__pycache__/
+.venv/
+.env*
+outputs/
